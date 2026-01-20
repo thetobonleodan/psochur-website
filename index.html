@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POSCHUR - Luxury Clothing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <!-- Left Side - About Button -->
+        <nav class="header-left">
+            <button class="nav-button about-button">ABOUT</button>
+        </nav>
+
+        <!-- Center - Brand Name and Logo -->
+        <div class="header-center">
+            <h1 class="brand-name">POSCHUR</h1>
+            <div class="logo-container">
+                <img src="logo.png" alt="POSCHUR Logo" class="brand-logo" id="brandLogo" onerror="this.style.display='none'">
+                <!-- Place your logo image file as "logo.png" in the same folder as index.html -->
+            </div>
+        </div>
+
+        <!-- Right Side - Profile and Cart -->
+        <div class="header-right">
+            <button class="icon-button profile-button" id="profileButton" aria-label="Profile">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+            </button>
+            <div class="cart-wrapper">
+                <div id="cart-toggle"></div>
+                <button class="icon-button cart-button" id="cartButton" aria-label="Cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sign In Modal -->
+    <div class="modal" id="signInModal">
+        <div class="modal-content">
+            <span class="close-button" id="closeModal">&times;</span>
+            <h2 class="modal-title">Sign In</h2>
+            <form id="signInForm" class="sign-in-form">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required placeholder="Enter your password">
+                </div>
+                <button type="submit" class="submit-button">Log In</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Product Section -->
+        <section class="product-section">
+            <div class="product-container">
+                <!-- Shopify Product Component -->
+                <div id='product-component-1768879880362'></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- About Modal -->
+    <div class="modal" id="aboutModal">
+        <div class="modal-content">
+            <span class="close-button" id="closeAboutModal">&times;</span>
+            <h2 class="modal-title">About POSCHUR</h2>
+            <div class="about-content">
+                <p>
+                    POSCHUR represents a fusion of timeless elegance and contemporary luxury. 
+                    Inspired by the sophisticated aesthetic of the 1980s, we craft garments 
+                    that celebrate refined taste and exceptional quality.
+                </p>
+                <p>
+                    Each piece is thoughtfully designed for those who appreciate the finer 
+                    things in life and seek to make a statement through understated elegance.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+    <!-- Shopify Buy Button Script -->
+    <script type="text/javascript">
+    /*<![CDATA[*/
+    (function () {
+      var scriptURL = 'https://sdks.shopifycdn.com/buy-button/latest/buy-button-storefront.min.js';
+      if (window.ShopifyBuy) {
+        if (window.ShopifyBuy.UI) {
+          ShopifyBuyInit();
+        } else {
+          loadScript();
+        }
+      } else {
+        loadScript();
+      }
+      function loadScript() {
+        var script = document.createElement('script');
+        script.async = true;
+        script.src = scriptURL;
+        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(script);
+        script.onload = ShopifyBuyInit;
+      }
+      function ShopifyBuyInit() {
+        var client = ShopifyBuy.buildClient({
+          domain: '0mgdae-e0.myshopify.com',
+          storefrontAccessToken: '5fa1d3adcb3df7ff29c0ff5fbb112368',
+        });
+        ShopifyBuy.UI.onReady(client).then(function (ui) {
+          ui.createComponent('product', {
+            id: '9006266810625',
+            node: document.getElementById('product-component-1768879880362'),
+            moneyFormat: '%24%7B%7Bamount%7D%7D',
+            options: {
+      "product": {
+        "styles": {
+          "product": {
+            "@media (min-width: 601px)": {
+              "max-width": "calc(25% - 20px)",
+              "margin-left": "20px",
+              "margin-bottom": "50px"
+            }
+          },
+          "button": {
+            "font-family": "Georgia, serif",
+            ":hover": {
+              "background-color": "#2C2C2C"
+            },
+            "background-color": "#2C2C2C",
+            ":focus": {
+              "background-color": "#2C2C2C"
+            },
+            "border-radius": "0px",
+            "color": "#FFFFF0",
+            "letter-spacing": "2px",
+            "text-transform": "uppercase"
+          }
+        },
+        "text": {
+          "button": "Add to cart"
+        }
+      },
+      "productSet": {
+        "styles": {
+          "products": {
+            "@media (min-width: 601px)": {
+              "margin-left": "-20px"
+            }
+          }
+        }
+      },
+      "modalProduct": {
+        "contents": {
+          "img": false,
+          "imgWithCarousel": true,
+          "button": false,
+          "buttonWithQuantity": true
+        },
+        "styles": {
+          "product": {
+            "@media (min-width: 601px)": {
+              "max-width": "100%",
+              "margin-left": "0px",
+              "margin-bottom": "0px"
+            }
+          },
+          "button": {
+            "font-family": "Georgia, serif",
+            ":hover": {
+              "background-color": "#2C2C2C"
+            },
+            "background-color": "#2C2C2C",
+            ":focus": {
+              "background-color": "#2C2C2C"
+            },
+            "border-radius": "0px",
+            "color": "#FFFFF0",
+            "letter-spacing": "2px",
+            "text-transform": "uppercase"
+          }
+        },
+        "text": {
+          "button": "Add to cart"
+        }
+      },
+      "option": {},
+      "cart": {
+        "styles": {
+          "button": {
+            "font-family": "Georgia, serif",
+            ":hover": {
+              "background-color": "#2C2C2C"
+            },
+            "background-color": "#2C2C2C",
+            ":focus": {
+              "background-color": "#2C2C2C"
+            },
+            "border-radius": "0px",
+            "color": "#FFFFF0",
+            "letter-spacing": "2px",
+            "text-transform": "uppercase"
+          },
+          "title": {
+            "color": "#1a1a1a",
+            "font-family": "Georgia, serif"
+          },
+          "header": {
+            "color": "#1a1a1a",
+            "font-family": "Georgia, serif"
+          },
+          "lineItems": {
+            "color": "#444",
+            "font-family": "Georgia, serif"
+          },
+          "subtotalText": {
+            "color": "#1a1a1a",
+            "font-family": "Georgia, serif"
+          },
+          "subtotal": {
+            "color": "#1a1a1a",
+            "font-family": "Georgia, serif"
+          },
+          "notice": {
+            "color": "#666",
+            "font-family": "Georgia, serif"
+          },
+          "currency": {
+            "color": "#1a1a1a",
+            "font-family": "Georgia, serif"
+          },
+          "close": {
+            "color": "#1a1a1a",
+            ":hover": {
+              "color": "#666"
+            }
+          },
+          "empty": {
+            "color": "#666",
+            "font-family": "Georgia, serif"
+          },
+          "noteDescription": {
+            "color": "#444",
+            "font-family": "Georgia, serif"
+          },
+          "discountText": {
+            "color": "#1a1a1a",
+            "font-family": "Georgia, serif"
+          },
+          "discountIcon": {
+            "fill": "#1a1a1a"
+          },
+          "discountAmount": {
+            "color": "#1a1a1a",
+            "font-family": "Georgia, serif"
+          }
+        },
+        "text": {
+          "total": "Subtotal",
+          "button": "Add to cart"
+        }
+      },
+      "toggle": {
+        "styles": {
+          "toggle": {
+            "font-family": "Georgia, serif",
+            "background-color": "#2C2C2C",
+            ":hover": {
+              "background-color": "#1a1a1a"
+            },
+            ":focus": {
+              "background-color": "#2C2C2C"
+            },
+            "color": "#FFFFF0"
+          }
+        }
+      },
+      "lineItem": {
+        "styles": {
+          "variantTitle": {
+            "color": "#444",
+            "font-family": "Georgia, serif"
+          },
+          "title": {
+            "color": "#1a1a1a",
+            "font-family": "Georgia, serif"
+          },
+          "price": {
+            "color": "#1a1a1a",
+            "font-family": "Georgia, serif"
+          },
+          "fullPrice": {
+            "color": "#666",
+            "font-family": "Georgia, serif"
+          },
+          "discount": {
+            "color": "#1a1a1a",
+            "font-family": "Georgia, serif"
+          },
+          "discountIcon": {
+            "fill": "#1a1a1a"
+          },
+          "quantity": {
+            "color": "#1a1a1a",
+            "font-family": "Georgia, serif"
+          },
+          "quantityIncrement": {
+            "color": "#1a1a1a",
+            "border-color": "#2C2C2C"
+          },
+          "quantityDecrement": {
+            "color": "#1a1a1a",
+            "border-color": "#2C2C2C"
+          },
+          "quantityInput": {
+            "color": "#1a1a1a",
+            "border-color": "#2C2C2C"
+          }
+        }
+      }
+    },
+          });
+          
+          // Create cart toggle component
+          ui.createComponent('cart', {
+            node: document.getElementById('cart-toggle'),
+            options: {
+              "cart": {
+                "styles": {
+                  "button": {
+                    "font-family": "Georgia, serif",
+                    ":hover": {
+                      "background-color": "#2C2C2C"
+                    },
+                    "background-color": "#2C2C2C",
+                    ":focus": {
+                      "background-color": "#2C2C2C"
+                    },
+                    "border-radius": "0px",
+                    "color": "#FFFFF0",
+                    "letter-spacing": "2px",
+                    "text-transform": "uppercase"
+                  },
+                  "title": {
+                    "color": "#1a1a1a",
+                    "font-family": "Georgia, serif"
+                  },
+                  "header": {
+                    "color": "#1a1a1a",
+                    "font-family": "Georgia, serif"
+                  },
+                  "lineItems": {
+                    "color": "#444",
+                    "font-family": "Georgia, serif"
+                  },
+                  "subtotalText": {
+                    "color": "#1a1a1a",
+                    "font-family": "Georgia, serif"
+                  },
+                  "subtotal": {
+                    "color": "#1a1a1a",
+                    "font-family": "Georgia, serif"
+                  },
+                  "notice": {
+                    "color": "#666",
+                    "font-family": "Georgia, serif"
+                  },
+                  "currency": {
+                    "color": "#1a1a1a",
+                    "font-family": "Georgia, serif"
+                  },
+                  "close": {
+                    "color": "#1a1a1a",
+                    ":hover": {
+                      "color": "#666"
+                    }
+                  },
+                  "empty": {
+                    "color": "#666",
+                    "font-family": "Georgia, serif"
+                  },
+                  "noteDescription": {
+                    "color": "#444",
+                    "font-family": "Georgia, serif"
+                  },
+                  "discountText": {
+                    "color": "#1a1a1a",
+                    "font-family": "Georgia, serif"
+                  },
+                  "discountIcon": {
+                    "fill": "#1a1a1a"
+                  },
+                  "discountAmount": {
+                    "color": "#1a1a1a",
+                    "font-family": "Georgia, serif"
+                  }
+                },
+                "text": {
+                  "total": "Subtotal",
+                  "button": "Checkout"
+                }
+              },
+              "toggle": {
+                "styles": {
+                  "toggle": {
+                    "font-family": "Georgia, serif",
+                    "background-color": "#2C2C2C",
+                    ":hover": {
+                      "background-color": "#1a1a1a"
+                    },
+                    ":focus": {
+                      "background-color": "#2C2C2C"
+                    },
+                    "color": "#FFFFF0"
+                  }
+                }
+              }
+            }
+          });
+        });
+      }
+    })();
+    /*]]>*/
+    </script>
+</body>
+</html>

@@ -1,0 +1,452 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: #FFFFF0; /* Ivory white */
+    color: #2C2C2C;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* Header Styles */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px;
+    background-color: #FFFFF0;
+    border-bottom: 1px solid rgba(44, 44, 44, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(10px);
+}
+
+.header-left,
+.header-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.header-left {
+    justify-content: flex-start;
+}
+
+.header-right {
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.header-center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.brand-name {
+    font-size: 48px;
+    font-weight: 300;
+    letter-spacing: 8px;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-family: 'Georgia', serif;
+}
+
+.logo-container {
+    width: 180px;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.brand-logo {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* Navigation Buttons */
+.nav-button {
+    background: none;
+    border: 1px solid #2C2C2C;
+    color: #2C2C2C;
+    padding: 12px 30px;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Georgia', serif;
+}
+
+.nav-button:hover {
+    background-color: #2C2C2C;
+    color: #FFFFF0;
+}
+
+/* Icon Buttons */
+.icon-button {
+    background: none;
+    border: 1px solid #2C2C2C;
+    color: #2C2C2C;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.icon-button:hover {
+    background-color: #2C2C2C;
+    color: #FFFFF0;
+}
+
+.cart-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.cart-button {
+    position: relative;
+}
+
+#cart-toggle {
+    display: none; /* Hide Shopify's default toggle, we'll use our custom button */
+}
+
+#cart-toggle .shopify-buy__cart-toggle {
+    display: none;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: #2C2C2C;
+    color: #FFFFF0;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* Main Content */
+.main-content {
+    padding: 80px 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Product Section */
+.product-section {
+    margin-top: 40px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* Shopify Product Component Styling */
+#product-component-1768879880362 {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Style Shopify buttons to match luxury aesthetic */
+#product-component-1768879880362 button,
+#product-component-1768879880362 .shopify-buy__btn {
+    font-family: 'Georgia', serif !important;
+    letter-spacing: 2px !important;
+    text-transform: uppercase !important;
+    border-radius: 0 !important;
+    border: 2px solid #2C2C2C !important;
+    background-color: #2C2C2C !important;
+    color: #FFFFF0 !important;
+    transition: all 0.3s ease !important;
+}
+
+#product-component-1768879880362 button:hover,
+#product-component-1768879880362 .shopify-buy__btn:hover {
+    background-color: transparent !important;
+    color: #2C2C2C !important;
+}
+
+/* Style Shopify product text */
+#product-component-1768879880362 .shopify-buy__product__title,
+#product-component-1768879880362 .shopify-buy__product__price {
+    font-family: 'Georgia', serif !important;
+    color: #1a1a1a !important;
+    letter-spacing: 1px !important;
+}
+
+/* Style Shopify cart */
+.shopify-buy__cart {
+    background-color: #FFFFF0 !important;
+    border: 2px solid #2C2C2C !important;
+    font-family: 'Georgia', serif !important;
+}
+
+.shopify-buy__cart__header {
+    border-bottom: 1px solid rgba(44, 44, 44, 0.2) !important;
+}
+
+.shopify-buy__cart__footer {
+    border-top: 1px solid rgba(44, 44, 44, 0.2) !important;
+}
+
+.product-info {
+    max-width: 600px;
+    text-align: center;
+}
+
+.product-title {
+    font-size: 42px;
+    font-weight: 300;
+    letter-spacing: 6px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    color: #1a1a1a;
+}
+
+.product-subtitle {
+    font-size: 18px;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+    color: #666;
+    font-style: italic;
+}
+
+.product-description {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+    color: #444;
+    text-align: left;
+}
+
+.product-details {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 50px;
+    text-align: left;
+    padding: 30px;
+    border: 1px solid rgba(44, 44, 44, 0.2);
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.detail-label {
+    font-weight: 600;
+    color: #2C2C2C;
+}
+
+.detail-value {
+    color: #666;
+}
+
+/* Purchase Button */
+.purchase-button {
+    background-color: #2C2C2C;
+    color: #FFFFF0;
+    border: 2px solid #2C2C2C;
+    padding: 18px 60px;
+    font-size: 16px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Georgia', serif;
+    font-weight: 400;
+}
+
+.purchase-button:hover {
+    background-color: transparent;
+    color: #2C2C2C;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+}
+
+.modal.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background-color: #FFFFF0;
+    padding: 50px 60px;
+    border: 2px solid #2C2C2C;
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.close-button {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 32px;
+    font-weight: 300;
+    color: #2C2C2C;
+    cursor: pointer;
+    line-height: 1;
+    transition: color 0.3s ease;
+}
+
+.close-button:hover {
+    color: #999;
+}
+
+.modal-title {
+    font-size: 32px;
+    font-weight: 300;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    text-align: center;
+    color: #1a1a1a;
+}
+
+/* Sign In Form */
+.sign-in-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #2C2C2C;
+}
+
+.form-group input {
+    padding: 12px 15px;
+    border: 1px solid #2C2C2C;
+    background-color: #FFFFF0;
+    color: #2C2C2C;
+    font-size: 14px;
+    font-family: 'Georgia', serif;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #999;
+}
+
+.form-group input::placeholder {
+    color: #999;
+}
+
+.submit-button {
+    background-color: #2C2C2C;
+    color: #FFFFF0;
+    border: 2px solid #2C2C2C;
+    padding: 14px 40px;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Georgia', serif;
+    margin-top: 10px;
+}
+
+.submit-button:hover {
+    background-color: transparent;
+    color: #2C2C2C;
+}
+
+/* About Content */
+.about-content {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444;
+}
+
+.about-content p {
+    margin-bottom: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .header-left,
+    .header-right {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .brand-name {
+        font-size: 36px;
+        letter-spacing: 6px;
+    }
+
+    .main-content {
+        padding: 40px 20px;
+    }
+
+    .product-title {
+        font-size: 32px;
+    }
+
+    .modal-content {
+        padding: 40px 30px;
+    }
+}
